@@ -298,19 +298,40 @@ function App() {
           
           {/* L&T stylized circular logo */}
           <svg viewBox="0 0 100 100" width="38" height="38" style={{ display: 'block' }}>
-            <circle cx="50" cy="50" r="46" fill="none" stroke="white" strokeWidth="5"/>
-            <path d="M30,30 L30,70 L58,70" fill="none" stroke="white" strokeWidth="7" strokeLinecap="square" strokeLinejoin="miter"/>
-            <path d="M42,32 L74,32 M58,32 L58,70" fill="none" stroke="white" strokeWidth="7" strokeLinecap="square"/>
+            <circle cx="50" cy="50" r="44" fill="none" stroke="white" strokeWidth="5.5"/>
+            {/* Slanted L */}
+            <path d="M 44,26 L 20,74 L 68,74 L 68,64 L 34,64 L 51,26 Z" fill="white" />
+            {/* Slanted T */}
+            <path d="M 57,26 L 80,26 L 80,36 L 62,36 L 52,56 L 42,56 L 52,36 Z" fill="white" />
           </svg>
           
           <div className="lt-header-sep"></div>
           
           <div className="lt-brand-text">
             <div className="lt-brand-title">
-              Digital Energy Solutions
-              <svg viewBox="0 0 24 24" width="10" height="10" fill="white" style={{ display: 'inline-block', marginLeft: '6px', verticalAlign: 'top', marginTop: '2px' }}>
-                <path d="M12 3l1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5z" />
-              </svg>
+              Digital Energy Soluti
+              <span className="lt-solutions-o" style={{ display: 'inline-block', lineHeight: 0, verticalAlign: 'middle', margin: '0 1px' }}>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" style={{ display: 'block' }}>
+                  {/* The letter 'o' circle */}
+                  <circle cx="12" cy="15" r="4" fill="none" stroke="white" strokeWidth="1.8" />
+                  {/* The upward arrowhead inside the circle */}
+                  <path d="M12,12.5 L14.5,16 L9.5,16 Z" fill="white" />
+                  {/* The connection lines going out of the circle */}
+                  <line x1="12" y1="11" x2="6" y2="5" stroke="white" strokeWidth="1.2" />
+                  <line x1="12" y1="11" x2="13" y2="4" stroke="white" strokeWidth="1.2" />
+                  <line x1="12" y1="11" x2="19" y2="6" stroke="white" strokeWidth="1.2" />
+                  
+                  {/* The top nodes */}
+                  <circle cx="6" cy="5" r="1.5" fill="white" stroke="white" />
+                  <circle cx="13" cy="4" r="1.5" fill="white" stroke="white" />
+                  <circle cx="19" cy="6" r="1.5" fill="white" stroke="white" />
+                  
+                  {/* Connection lines between top nodes */}
+                  <line x1="6" y1="5" x2="13" y2="4" stroke="white" strokeWidth="1" />
+                  <line x1="13" y1="4" x2="19" y2="6" stroke="white" strokeWidth="1" />
+                </svg>
+              </span>
+              ns
             </div>
             <div className="lt-brand-subtitle">Power Transmission & Distribution</div>
             <div className="lt-brand-powered">Powered by L&T Spark™</div>

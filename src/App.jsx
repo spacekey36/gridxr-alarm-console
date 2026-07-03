@@ -279,14 +279,41 @@ function App() {
   return (
     <div className="app-container">
       {/* Top Header */}
-      <header className="app-header">
-        <div className="header-left">
-          <div className="logo-container">
-            <LayoutGrid size={24} strokeWidth={2.5} />
-          </div>
-          <div className="brand-text">
-            <span className="brand-name">GridXR</span>
-            <span className="brand-sub">Control Centre Immersive Interface</span>
+      <header className="app-header lt-header">
+        <div className="lt-header-left">
+          {/* 3x3 square grid icon */}
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="white">
+            <rect x="3" y="3" width="4" height="4" rx="0.5" />
+            <rect x="10" y="3" width="4" height="4" rx="0.5" />
+            <rect x="17" y="3" width="4" height="4" rx="0.5" />
+            <rect x="3" y="10" width="4" height="4" rx="0.5" />
+            <rect x="10" y="10" width="4" height="4" rx="0.5" />
+            <rect x="17" y="10" width="4" height="4" rx="0.5" />
+            <rect x="3" y="17" width="4" height="4" rx="0.5" />
+            <rect x="10" y="17" width="4" height="4" rx="0.5" />
+            <rect x="17" y="17" width="4" height="4" rx="0.5" />
+          </svg>
+          
+          <div className="lt-header-sep"></div>
+          
+          {/* L&T stylized circular logo */}
+          <svg viewBox="0 0 100 100" width="38" height="38" style={{ display: 'block' }}>
+            <circle cx="50" cy="50" r="46" fill="none" stroke="white" strokeWidth="5"/>
+            <path d="M30,30 L30,70 L58,70" fill="none" stroke="white" strokeWidth="7" strokeLinecap="square" strokeLinejoin="miter"/>
+            <path d="M42,32 L74,32 M58,32 L58,70" fill="none" stroke="white" strokeWidth="7" strokeLinecap="square"/>
+          </svg>
+          
+          <div className="lt-header-sep"></div>
+          
+          <div className="lt-brand-text">
+            <div className="lt-brand-title">
+              Digital Energy Solutions
+              <svg viewBox="0 0 24 24" width="10" height="10" fill="white" style={{ display: 'inline-block', marginLeft: '6px', verticalAlign: 'top', marginTop: '2px' }}>
+                <path d="M12 3l1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5z" />
+              </svg>
+            </div>
+            <div className="lt-brand-subtitle">Power Transmission & Distribution</div>
+            <div className="lt-brand-powered">Powered by L&T Spark™</div>
           </div>
         </div>
         
@@ -608,7 +635,6 @@ function App() {
                   <th>Event Description</th>
                   <th>Severity</th>
                   <th>Status</th>
-                  <th>Operator</th>
                 </tr>
               </thead>
               <tbody>
@@ -643,7 +669,6 @@ function App() {
                           {alarm.status}
                         </span>
                       </td>
-                      <td className="cell-operator">{alarm.operator}</td>
                     </tr>
                   );
                 })}
@@ -651,7 +676,7 @@ function App() {
                 {/* Historical Buffer Row separator */}
                 {historicalFiltered.length > 0 && (
                   <tr className="historical-buffer-row">
-                    <td colSpan="7">... Historical Buffer ...</td>
+                    <td colSpan="6">... Historical Buffer ...</td>
                   </tr>
                 )}
 
@@ -686,14 +711,13 @@ function App() {
                           {alarm.status}
                         </span>
                       </td>
-                      <td className="cell-operator" style={{ opacity: 0.6 }}>{alarm.operator}</td>
                     </tr>
                   );
                 })}
 
                 {filteredAlarms.length === 0 && (
                   <tr>
-                    <td colSpan="7" style={{ textAlign: 'center', padding: '32px 0', color: 'var(--text-light)' }}>
+                    <td colSpan="6" style={{ textAlign: 'center', padding: '32px 0', color: 'var(--text-light)' }}>
                       No active alerts matching the selected filters.
                     </td>
                   </tr>

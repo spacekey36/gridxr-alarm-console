@@ -1087,3 +1087,79 @@
 .settings-select:hover {
   border-color: var(--border-dark);
 }
+
+/* L&T Header Custom Styles */
+.app-header.lt-header {
+  background-color: #001f54; /* Deep Navy Blue */
+  height: 76px;
+  padding: 0 24px;
+  border-bottom: none;
+}
+
+.lt-header-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.lt-header-sep {
+  width: 1px;
+  height: 44px;
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+.lt-brand-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.lt-brand-title {
+  display: flex;
+  align-items: center;
+  font-size: 15px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.3px;
+  line-height: 1.2;
+}
+
+.lt-brand-subtitle {
+  font-size: 11px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.85);
+  font-style: italic;
+  line-height: 1.2;
+  margin-top: 1px;
+}
+
+.lt-brand-powered {
+  font-size: 8px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.6);
+  letter-spacing: 0.5px;
+  margin-top: 2px;
+  text-transform: uppercase;
+}
+
+/* Make right side elements light/white to match the dark header */
+.app-header.lt-header .status-item {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.app-header.lt-header .status-item svg {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.app-header.lt-header .icon-btn {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.app-header.lt-header .icon-btn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+.app-header.lt-header .header-actions {
+  border-left: 1px solid rgba(255, 255, 255, 0.2);
+}

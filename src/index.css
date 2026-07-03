@@ -54,6 +54,7 @@ body.theme-light {
   --primary: #2563eb;
   --primary-light: #eff6ff;
   --primary-hover: #1d4ed8;
+  --lt-blue: #0a58a6;
 }
 
 /* Dark Theme Variables */
@@ -73,6 +74,7 @@ body.theme-dark {
   --primary: #3b82f6;
   --primary-light: rgba(59, 130, 246, 0.15);
   --primary-hover: #2563eb;
+  --lt-blue: #60a5fa;
 }
 
 * {

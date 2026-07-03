@@ -281,21 +281,6 @@ function App() {
       {/* Top Header */}
       <header className="app-header lt-header">
         <div className="lt-header-left">
-          {/* 3x3 square grid icon */}
-          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
-            <rect x="3" y="3" width="4" height="4" rx="0.5" />
-            <rect x="10" y="3" width="4" height="4" rx="0.5" />
-            <rect x="17" y="3" width="4" height="4" rx="0.5" />
-            <rect x="3" y="10" width="4" height="4" rx="0.5" />
-            <rect x="10" y="10" width="4" height="4" rx="0.5" />
-            <rect x="17" y="10" width="4" height="4" rx="0.5" />
-            <rect x="3" y="17" width="4" height="4" rx="0.5" />
-            <rect x="10" y="17" width="4" height="4" rx="0.5" />
-            <rect x="17" y="17" width="4" height="4" rx="0.5" />
-          </svg>
-          
-          <div className="lt-header-sep"></div>
-          
           {/* L&T stylized circular logo */}
           <svg viewBox="0 0 100 100" width="38" height="38" style={{ display: 'block' }}>
             <circle cx="50" cy="50" r="44" fill="none" stroke="currentColor" strokeWidth="5.5"/>
@@ -334,7 +319,6 @@ function App() {
               ns
             </div>
             <div className="lt-brand-subtitle">Power Transmission & Distribution</div>
-            <div className="lt-brand-powered">Powered by L&T Spark™</div>
           </div>
         </div>
         
